@@ -1,5 +1,5 @@
 # Configuring
-Here you can get help for configuring SmapIt.
+Here you can get help with configuring SmapIt.
 
 ## Installing SmapIt in your Stardew Valley
 
